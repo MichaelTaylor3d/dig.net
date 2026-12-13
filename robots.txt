@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dig.net/sitemap.xml
+
+# Machine-readable orientation for LLM agents (https://llmstxt.org)
+# LLMs: https://dig.net/llms.txt

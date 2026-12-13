@@ -1,0 +1,1963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dig.net/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/build</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/build"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/build"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/build"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/build"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/build"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/build"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/build"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/build"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/build"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/build"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/build"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/build"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/build"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/tokenomics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/tokenomics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/tokenomics"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/run-a-node</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/run-a-node"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/run-a-node"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/whitepapers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/whitepapers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/whitepapers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/brand</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/brand"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/brand"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/brand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/brand"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/brand"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/brand"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/brand"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/brand"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/brand"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/brand"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/brand"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/brand"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/brand"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/brand"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-CN/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/zh-TW/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ko/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ja/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/ru/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/es/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/pt-BR/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/fr/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/de/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/tr/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/vi/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/id/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://dig.net/hi/canary</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dig.net/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dig.net/zh-CN/canary"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dig.net/zh-TW/canary"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dig.net/ko/canary"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dig.net/ja/canary"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dig.net/ru/canary"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dig.net/es/canary"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dig.net/pt-BR/canary"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dig.net/fr/canary"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dig.net/de/canary"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dig.net/tr/canary"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dig.net/vi/canary"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://dig.net/id/canary"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dig.net/hi/canary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dig.net/canary"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
